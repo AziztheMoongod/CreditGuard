@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: credit_default_prediction
+Version: 0.1
+Requires-Dist: xgboost
+Requires-Dist: scikit-learn
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Requires-Dist: shap
+Dynamic: requires-dist
